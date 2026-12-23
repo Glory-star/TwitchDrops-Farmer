@@ -29,10 +29,10 @@ Twitch Drops — портативное Windows-приложение для пр
 
 ## Возможности
 
-- **Очередь игр.** Выбирайте приоритеты и разрешайте переход к другим кампаниям после них.
-- **Просмотр в трее.** Окно можно скрыть, пока Twitch продолжает начислять минуты.
-- **Подтверждённый прогресс.** Приложение показывает минуты по данным Twitch и может автоматически забирать доступные награды.
-- **Отдельные профили.** Для разных аккаунтов можно использовать отдельные папки с настройками и статистикой.
+- **Очередь игр и приоритеты.** Выбирайте порядок игр, добавляйте исключения и разрешайте переход к другим кампаниям после приоритетов.
+- **Просмотр в трее.** Окно можно скрыть, пока Twitch продолжает начислять минуты; кнопки сворачивания и закрытия настраиваются отдельно.
+- **Подтверждённый прогресс и награды.** Приложение показывает минуты по данным Twitch, ведёт статистику по дням и каталог наград, а при включённом автополучении забирает доступные дропы.
+- **Современный интерфейс и профили.** Темы `Modern` и `Graphite`, масштаб 90–120%, компактный режим, перенос настроек (экспорт/импорт), управление ядрами CPU и отдельные папки профилей для разных аккаунтов.
 
 ## Первый запуск
 
@@ -78,7 +78,7 @@ Twitch Drops — портативное Windows-приложение для пр
 
 ## Обновления
 
-Откройте **Настройки → Дополнительно → Проверить обновления**. Там же можно включить автообновление. При включённой настройке приложение установит подписанную сборку после остановки просмотра и перезапустится с тем же профилем.
+Откройте **Настройки → Дополнительно → Проверить обновления**. Там же можно включить автообновление. При включённой настройке приложение установит подписанную сборку после остановки просмотра или готовности текущей награды (но не более чем через 30 минут) и перезапустится с тем же профилем.
 
 ## Українська
 
@@ -121,7 +121,7 @@ Twitch Drops — портативна програма для Windows x64, як�
 
 Якщо завантажений EXE не має підпису видавця Windows, SmartScreen може попередити про невідому програму або видавця. Це перевірка репутації. Про виявлення загрози антивірус повідомляє окремо. [Документація Microsoft](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
 
-Виберіть **Налаштування → Додатково → Перевірити оновлення**. Там само можна ввімкнути автоматичні оновлення. Перед встановленням програма перевіряє підпис файла з версією та контрольну суму EXE. Автоматичне встановлення відбувається після зупинки перегляду, після чого програма відкривається з тим самим профілем.
+Виберіть **Налаштування → Додатково → Перевірити оновлення**. Там само можна ввімкнути автоматичні оновлення. Перед встановленням програма перевіряє підпис файла з версією та контрольну суму EXE. Автоматичне встановлення відбувається після зупинки перегляду або готовності поточної нагороди (але не пізніше ніж через 30 хвилин), після чого програма відкривається з тим самим профілем.
 
 ## English
 
@@ -164,7 +164,7 @@ Enter your password on the Twitch website in your regular browser. The local set
 
 If the downloaded EXE has no Windows publisher signature, SmartScreen may warn about an unrecognized app or publisher based on reputation. Your antivirus reports a threat detection separately. [Microsoft documentation](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
 
-Open **Settings → Advanced → Check for updates**. You can also enable automatic updates there. Before installing an update, the app verifies the signature on the release information and checks the downloaded EXE against its checksum. Automatic installation waits for viewing to stop, then the app restarts with the same profile.
+Open **Settings → Advanced → Check for updates**. You can also enable automatic updates there. Before installing an update, the app verifies the signature on the release information and checks the downloaded EXE against its checksum. Automatic installation waits for viewing to stop or for the current reward to complete (up to 30 minutes), then the app restarts with the same profile.
 
 
 ---
