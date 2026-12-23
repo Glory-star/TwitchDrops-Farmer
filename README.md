@@ -80,6 +80,8 @@ Twitch Drops — портативное Windows-приложение для пр
 
 Откройте **Настройки → Дополнительно → Проверить обновления**. Там же можно включить автообновление. При включённой настройке приложение установит подписанную сборку после остановки просмотра или готовности текущей награды (но не более чем через 30 минут) и перезапустится с тем же профилем.
 
+> **Если не обновляется со старой версии (до `2026.12.23.93`)** или появляется сообщение «Закройте другие профили…»: закройте программу, скачайте свежий `TwitchDrops.exe` (или `TwitchDrops-portable.zip`) из [Releases](https://github.com/Glory-star/TwitchDrops-Farmer/releases/latest) и замените `TwitchDrops.exe` в своей папке. Папка `data` (вход, игры и статистика) полностью сохранится. Начиная с `2026.12.23.93` эта ошибка установщика исправлена.
+
 ## Українська
 
 ### Для чого потрібен Twitch Drops
@@ -123,6 +125,8 @@ Twitch Drops — портативна програма для Windows x64, як�
 
 Виберіть **Налаштування → Додатково → Перевірити оновлення**. Там само можна ввімкнути автоматичні оновлення. Перед встановленням програма перевіряє підпис файла з версією та контрольну суму EXE. Автоматичне встановлення відбувається після зупинки перегляду або готовності поточної нагороди (але не пізніше ніж через 30 хвилин), після чого програма відкривається з тим самим профілем.
 
+> **Якщо не оновлюється зі старої версії (до `2026.12.23.93`)** або з’являється повідомлення «Закрийте інші профілі…»: закрийте програму, завантажте свіжий `TwitchDrops.exe` (або `TwitchDrops-portable.zip`) із [Releases](https://github.com/Glory-star/TwitchDrops-Farmer/releases/latest) і замініть `TwitchDrops.exe` у своїй папці. Папка `data` (вхід, ігри й статистика) повністю збережеться. Починаючи з `2026.12.23.93` цю помилку інсталятора виправлено.
+
 ## English
 
 ### What Twitch Drops does
@@ -165,6 +169,8 @@ Enter your password on the Twitch website in your regular browser. The local set
 If the downloaded EXE has no Windows publisher signature, SmartScreen may warn about an unrecognized app or publisher based on reputation. Your antivirus reports a threat detection separately. [Microsoft documentation](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
 
 Open **Settings → Advanced → Check for updates**. You can also enable automatic updates there. Before installing an update, the app verifies the signature on the release information and checks the downloaded EXE against its checksum. Automatic installation waits for viewing to stop or for the current reward to complete (up to 30 minutes), then the app restarts with the same profile.
+
+> **If updating from an older version (before `2026.12.23.93`) fails** or shows “Close other profiles…”: close the app, download the latest `TwitchDrops.exe` (or `TwitchDrops-portable.zip`) from [Releases](https://github.com/Glory-star/TwitchDrops-Farmer/releases/latest), and replace `TwitchDrops.exe` in your folder. Your `data` folder (sign-in, games, and statistics) is preserved. Starting with `2026.12.23.93`, this installer issue is fixed.
 
 
 ---
